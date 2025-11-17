@@ -8,10 +8,16 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css"
+    />
+
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
@@ -24,6 +30,8 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <script src="chatbot-widget.js"></script>
   </head>
 
   <body>
@@ -32,7 +40,7 @@
         <a href="#" class="navbar-brand d-flex align-items-center">
           <!-- <img src="images/kadak-adda-logo.jpeg" alt="Kadak Adda Logo" width="50" height="50"> -->
           <div class="image-nav">
-            <img src="nav_image.jpeg" alt="" />
+            <img src="images/nav_image.jpeg" alt="" />
           </div>
 
           <span class="fw-bold text-white">Kadak Adda</span>
@@ -77,19 +85,19 @@
     </header>
     <!-- Hero Section -->
     <section class="hero">
-        <div class="container">
-            <h1>Fresh Handcrafted Chai Every Day</h1>
-            <p>Made with real ingredients and served with warmth.</p>
-            <button
-                id="openTakeaway"
-                class="btn btn-takeaway"
-                data-bs-toggle="modal"
-                data-bs-target="#takeawayModal"
-            >
-                Order for Takeaway
-            </button>
-        </div>
-        <div class="scroll-indicator"></div>
+      <div class="container">
+        <h1>Fresh Handcrafted Chai Every Day</h1>
+        <p>Made with real ingredients and served with warmth.</p>
+        <button
+          id="openTakeaway"
+          class="btn btn-takeaway"
+          data-bs-toggle="modal"
+          data-bs-target="#takeawayModal"
+        >
+          Order for Takeaway
+        </button>
+      </div>
+      <div class="scroll-indicator"></div>
     </section>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
@@ -130,8 +138,8 @@
           <div class="col-md-4">
             <div class="menu-item p-4">
               <img
-                src="masala.jpg"
-                alt="Masala Chai"
+                src="images/masala.jpg"
+                alt="images/Masala Chai"
                 class="img-fluid rounded mb-3"
               />
               <h5>Masala Chai</h5>
@@ -142,8 +150,8 @@
           <div class="col-md-4">
             <div class="menu-item p-4">
               <img
-                src="kulhad.jpg"
-                alt="Kulhad Chai"
+                src="images/kulhad.jpg"
+                alt="images/Kulhad Chai"
                 class="img-fluid rounded mb-3"
               />
               <h5>Kulhad Chai</h5>
@@ -154,7 +162,7 @@
           <div class="col-md-4">
             <div class="menu-item p-4">
               <img
-                src="ginger.jpg"
+                src="images/ginger.jpg"
                 alt="Ginger Elaichi Chai"
                 class="img-fluid rounded mb-3"
               />
@@ -166,7 +174,7 @@
           <div class="col-md-4">
             <div class="menu-item p-4">
               <img
-                src="chocolate.jpg"
+                src="images/chocolate.jpg"
                 alt="Chocolate Chai"
                 class="img-fluid rounded mb-3"
               />
@@ -178,7 +186,7 @@
           <div class="col-md-4">
             <div class="menu-item p-4">
               <img
-                src="cold.jpg"
+                src="images/cold.jpg"
                 alt="Iced Tea"
                 class="img-fluid rounded mb-3"
               />
@@ -190,7 +198,7 @@
           <div class="col-md-4">
             <div class="menu-item p-4">
               <img
-                src="snacks.jpg"
+                src="images/snacks.jpg"
                 alt="Snacks"
                 class="img-fluid rounded mb-3"
               />
@@ -213,14 +221,14 @@
         <div class="row g-4 justify-content-center gallery-grid">
           <div class="col-lg-4 col-md-6 col-sm-6 gallery-item">
             <a
-              href="pexels-thoda-creative-2082364-3904035.jpg"
+              href="images/pexels-thoda-creative-2082364-3904035.jpg"
               data-lightbox="chai-gallery"
               data-title="Freshly brewed kadak chai"
               class="gallery-link"
             >
               <div class="gallery-image-wrapper">
                 <img
-                  src="pexels-thoda-creative-2082364-3904035.jpg"
+                  src="images/pexels-thoda-creative-2082364-3904035.jpg"
                   alt="Kadak Chai"
                   class="gallery-img"
                 />
@@ -237,14 +245,14 @@
 
           <div class="col-lg-4 col-md-6 col-sm-6 gallery-item">
             <a
-              href="glass_cup.jpg"
+              href="images/glass_cup.jpg"
               data-lightbox="chai-gallery"
               data-title="Kulhad Chai served hot"
               class="gallery-link"
             >
               <div class="gallery-image-wrapper">
                 <img
-                  src="glass_cup.jpg"
+                  src="images/glass_cup.jpg"
                   alt="Kulhad Chai"
                   class="gallery-img"
                 />
@@ -261,13 +269,13 @@
 
           <div class="col-lg-4 col-md-6 col-sm-6 gallery-item">
             <a
-              href="bunnn.png"
+              href="images/bunnn.png"
               data-lightbox="chai-gallery"
               data-title="Chai & Bun Maska Combo"
               class="gallery-link"
             >
               <div class="gallery-image-wrapper">
-                <img src="bunnn.png" alt="Bun Maska" class="gallery-img" />
+                <img src="images/bunnn.png" alt="Bun Maska" class="gallery-img" />
                 <div class="gallery-overlay">
                   <div class="gallery-content">
                     <h4 class="gallery-caption">Perfect Combo</h4>
@@ -281,13 +289,13 @@
 
           <div class="col-lg-4 col-md-6 col-sm-6 gallery-item">
             <a
-              href="ambience.jpg"
+              href="images/ambience.jpg"
               data-lightbox="chai-gallery"
               data-title="Evening chai ambience"
               class="gallery-link"
             >
               <div class="gallery-image-wrapper">
-                <img src="ambience.jpg" alt="Ambience" class="gallery-img" />
+                <img src="images/ambience.jpg" alt="Ambience" class="gallery-img" />
                 <div class="gallery-overlay">
                   <div class="gallery-content">
                     <h4 class="gallery-caption">Cozy Ambience</h4>
@@ -301,13 +309,13 @@
 
           <div class="col-lg-4 col-md-6 col-sm-6 gallery-item">
             <a
-              href="tea flavours.jpg"
+              href="images/tea flavours.jpg"
               data-lightbox="chai-gallery"
               data-title="Assorted chai flavors"
               class="gallery-link"
             >
               <div class="gallery-image-wrapper">
-                <img src="tea flavours.jpg" alt="Flavors" class="gallery-img" />
+                <img src="images/tea flavours.jpg" alt="Flavors" class="gallery-img" />
                 <div class="gallery-overlay">
                   <div class="gallery-content">
                     <h4 class="gallery-caption">Variety</h4>
@@ -321,13 +329,13 @@
 
           <div class="col-lg-4 col-md-6 col-sm-6 gallery-item">
             <a
-              href="adda.jpg"
+              href="images/adda.jpg"
               data-lightbox="chai-gallery"
               data-title="Kadak Adda – Your chai spot!"
               class="gallery-link"
             >
               <div class="gallery-image-wrapper">
-                <img src="adda.jpg" alt="Kadak Adda" class="gallery-img" />
+                <img src="images/adda.jpg" alt="Kadak Adda" class="gallery-img" />
                 <div class="gallery-overlay">
                   <div class="gallery-content">
                     <h4 class="gallery-caption">Kadak Adda</h4>
@@ -395,7 +403,7 @@
         <div class="row justify-content-center">
           <div class="col-lg-8 col-md-10 col-12">
             <div class="automation-card h-100 compact-card feedback-card">
-              <h2 class="text-center mb-2">AI Feedback Insights</h2>
+              <h2 class="text-center mb-2">We’d Love Your Feedback</h2>
               <p class="text-center small text-muted mb-4">
                 Share your experience and help us improve! Collect feedback
                 instantly and surface what matters most.
@@ -455,52 +463,52 @@
         </div>
       </div>
     </section>
-<div class="api-key-banner p-4 mb-4 rounded-4">
-          <div class="row g-3 align-items-center">
-            <div class="col-lg-4">
-              <label for="geminiApiKey" class="form-label fw-semibold mb-0"
-                >Google Gemini API Key</label
+    <div class="api-key-banner p-4 mb-4 rounded-4">
+      <div class="row g-3 align-items-center">
+        <div class="col-lg-4">
+          <label for="geminiApiKey" class="form-label fw-semibold mb-0"
+            >Google Gemini API Key</label
+          >
+          <p class="small mb-0 text-muted">
+            Create a free key at
+            <a
+              href="https://aistudio.google.com/app/apikey"
+              target="_blank"
+              rel="noopener"
+              >Google AI Studio</a
+            >. Stored locally in your browser.
+          </p>
+        </div>
+        <div class="col-lg-8">
+          <div class="d-flex flex-column flex-lg-row gap-2">
+            <input
+              type="password"
+              id="geminiApiKey"
+              class="form-control"
+              placeholder="Paste your Gemini API key"
+              autocomplete="off"
+            />
+            <div class="d-flex gap-2">
+              <button
+                type="button"
+                id="saveGeminiKey"
+                class="btn btn-chai px-4"
               >
-              <p class="small mb-0 text-muted">
-                Create a free key at
-                <a
-                  href="https://aistudio.google.com/app/apikey"
-                  target="_blank"
-                  rel="noopener"
-                  >Google AI Studio</a
-                >. Stored locally in your browser.
-              </p>
-            </div>
-            <div class="col-lg-8">
-              <div class="d-flex flex-column flex-lg-row gap-2">
-                <input
-                  type="password"
-                  id="geminiApiKey"
-                  class="form-control"
-                  placeholder="Paste your Gemini API key"
-                  autocomplete="off"
-                />
-                <div class="d-flex gap-2">
-                  <button
-                    type="button"
-                    id="saveGeminiKey"
-                    class="btn btn-chai px-4"
-                  >
-                    Save
-                  </button>
-                  <button
-                    type="button"
-                    id="toggleGeminiKey"
-                    class="btn btn-outline-chai px-3"
-                  >
-                    Show
-                  </button>
-                </div>
-              </div>
-              <p id="geminiStatus" class="small text-success mt-2 mb-0"></p>
+                Save
+              </button>
+              <button
+                type="button"
+                id="toggleGeminiKey"
+                class="btn btn-outline-chai px-3"
+              >
+                Show
+              </button>
             </div>
           </div>
+          <p id="geminiStatus" class="small text-success mt-2 mb-0"></p>
         </div>
+      </div>
+    </div>
     <footer class="footer-modern">
       <div class="container text-center">
         <p class="footer-text">Show Us Some Love On</p>
@@ -770,9 +778,7 @@
         </div>
       </div>
     </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
-    <script src="dasboard.js"></script>
-    <script src="chatbot-widget.js"></script>
+
     <!-- Add this new line -->
 
     <script
@@ -780,10 +786,10 @@
       integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
       crossorigin="anonymous"
     ></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
-
     <script src="dasboard.js"></script>
+<script>
+  
+</script>
+
   </body>
 </html>

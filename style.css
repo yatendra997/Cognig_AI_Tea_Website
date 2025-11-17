@@ -185,7 +185,7 @@ section {
   justify-content: center;
   flex-direction: column;
 
-  min-height: 100vh; /* full height */
+  min-height: 100vh; 
   padding: 0 20px;
   position: relative;
   overflow: hidden;
@@ -199,7 +199,7 @@ section {
   right: 0;
   bottom: 0;
   background: linear-gradient(45deg, rgba(213, 122, 13, 0.15) 0%, transparent 100%);
-  animation: shimmer 3s infinite;
+  /* animation: shimmer 3s infinite; */
   background-size: 200% 200%;
   z-index: 0;
 }
@@ -207,7 +207,7 @@ section {
 .hero h1 {
   font-size: 3.5rem;
   font-weight: 700;
-  animation: fadeInDown 1.2s ease, float 6s ease-in-out infinite 1.5s;
+  /* animation: fadeInDown 1.2s ease, float 6s ease-in-out infinite 1.5s; */
   position: relative;
   z-index: 1;
 }
@@ -215,7 +215,7 @@ section {
 .hero p {
   font-size: 1.25rem;
   margin: 20px 0;
-  animation: fadeInUp 1.2s ease 0.3s both;
+  /* animation: fadeInUp 1.2s ease 0.3s both; */
   position: relative;
   z-index: 1;
 }
@@ -223,7 +223,7 @@ section {
 .hero .btn-chai {
   position: relative;
   z-index: 1;
-  animation: fadeInUp 1.2s ease 0.6s both, pulse 2s ease-in-out infinite 2s;
+  /* animation: fadeInUp 1.2s ease 0.6s both, pulse 2s ease-in-out infinite 2s; */
 }
 
 
@@ -235,7 +235,7 @@ section {
   right: 0;
   bottom: 0;
   background: linear-gradient(45deg, rgba(213, 122, 13, 0.15) 0%, transparent 100%);
-  animation: shimmer 3s infinite;
+  /* animation: shimmer 3s infinite; */
   background-size: 200% 200%;
 }
 
@@ -248,13 +248,13 @@ section {
   right: 0;
   bottom: 0;
   background: linear-gradient(45deg, rgba(213, 122, 13, 0.1) 0%, transparent 100%);
-  animation: shimmer 3s infinite;
+  /* animation: shimmer 3s infinite; */
   background-size: 200% 200%;
 }
 
 .hero h1 {
   font-size: 3rem;
-  animation: fadeInDown 1.2s ease, float 6s ease-in-out infinite 1.5s;
+  /* animation: fadeInDown 1.2s ease, float 6s ease-in-out infinite 1.5s; */
   position: relative;
   z-index: 1;
 }
@@ -262,13 +262,13 @@ section {
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 20px;
-  animation: fadeInUp 1.2s ease 0.3s both;
+  /* animation: fadeInUp 1.2s ease 0.3s both; */
   position: relative;
   z-index: 1;
 }
 
 .hero .btn-chai {
-  animation: fadeInUp 1.2s ease 0.6s both, pulse 2s ease-in-out infinite 2s;
+  /* animation: fadeInUp 1.2s ease 0.6s both, pulse 2s ease-in-out infinite 2s; */
   position: relative;
   z-index: 1;
 }
@@ -377,11 +377,11 @@ section {
   color: #5c4033; /* Dark brown hover */
   transform: translateY(-4px) scale(1.1);
 }
-
+/* 
 @keyframes shimmer {
   0% { background-position: -200% 0; }
   100% { background-position: 200% 0; }
-}
+} */
 
 @media (max-width: 576px) {
   .footer-icons a {
@@ -515,7 +515,7 @@ nav a:hover::after {
   }
 }
 
-@keyframes bounce {
+/* @keyframes bounce {
   0%, 20%, 50%, 80%, 100% {
     transform: translateY(0);
   }
@@ -525,9 +525,9 @@ nav a:hover::after {
   60% {
     transform: translateY(-5px);
   }
-}
+} */
 
-@keyframes slideUp {
+/* @keyframes slideUp {
   from {
     opacity: 0;
     transform: translateY(20px) scale(0.95);
@@ -536,7 +536,7 @@ nav a:hover::after {
     opacity: 1;
     transform: translateY(0) scale(1);
   }
-}
+} */
 
 @keyframes messageSlide {
   from {
@@ -1022,15 +1022,21 @@ nav a:hover::after {
   height: 260px;
   overflow-y: auto;
   border: 1px solid rgba(213, 122, 13, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
-
 .chat-message {
+  display: inline-block; /* Changed from default to inline-block */
+  max-width: 80%; /* Maximum width to prevent too wide messages */
   padding: 12px 14px;
   border-radius: 12px;
   margin-bottom: 12px;
   font-size: 0.95rem;
   line-height: 1.4;
   animation: messageSlide 0.3s ease;
+  word-wrap: break-word;
+  word-break: break-word;
 }
 
 .chat-message.bot {
@@ -1038,17 +1044,17 @@ nav a:hover::after {
   color: #fff;
   border-bottom-left-radius: 4px;
 }
-
-.chat-message.user {
-  background-color: #ffe6cc;
-  color: #5c4033;
-  border-bottom-right-radius: 4px;
-  text-align: right;
-}
-
-.chat-input input {
-  background-color: #fff;
-  border: 1px solid rgba(92, 64, 51, 0.15);
+.chat-message {
+  display: inline-block; /* Changed from default to inline-block */
+  max-width: 80%; /* Maximum width to prevent too wide messages */
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  animation: messageSlide 0.3s ease;
+  word-wrap: break-word;
+  word-break: break-word;
 }
 
 .automation-output {
@@ -1924,7 +1930,7 @@ html {
             left: 0;
             width: 100%;
             height: 100%;
-            background-image: url('holding-cups.jpeg');
+            background-image: url('images/holding-cups.jpeg');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -2000,14 +2006,14 @@ html {
         }
 
         /* Scroll indicator */
-        .scroll-indicator {
+        /* .scroll-indicator {
             position: absolute;
             bottom: 30px;
             left: 50%;
             transform: translateX(-50%);
             z-index: 3;
             animation: bounce 2s infinite;
-        }
+        } */
 
         .scroll-indicator::after {
             content: '↓';
@@ -2017,7 +2023,7 @@ html {
         }
 
         /* Animations */
-        @keyframes slideInLeft {
+        /* @keyframes slideInLeft {
             from {
                 opacity: 0;
                 transform: translateX(-100px);
@@ -2026,8 +2032,8 @@ html {
                 opacity: 1;
                 transform: translateX(0);
             }
-        }
-
+        } */
+/* 
         @keyframes bounce {
             0%, 20%, 50%, 80%, 100% {
                 transform: translateX(-50%) translateY(0);
@@ -2038,7 +2044,7 @@ html {
             60% {
                 transform: translateX(-50%) translateY(-5px);
             }
-        }
+        } */
 
         /* Responsive Design */
         @media (max-width: 768px) {

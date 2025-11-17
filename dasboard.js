@@ -6,7 +6,7 @@ window.callGemini = async function (prompt, options = {}, retryCount = 0) {
   const geminiApiKeyInput = document.getElementById("geminiApiKey");
 
   function getGeminiKey() {
-    const key = geminiApiKeyInput?.value.trim();
+    const key = geminiApiKeyInput?.value.trim() || localStorage.getItem("kadak-gemini-key");
     if (!key) throw new Error("⚠️ Please enter your Gemini API key first.");
     return key;
   }
@@ -207,15 +207,38 @@ document.addEventListener("DOMContentLoaded", function () {
     closeMobileNav();
   });
 
-  // ===== Gemini API Setup =====
+  // ===== Gemini API Setup & Auto-Hide Banner =====
   const geminiApiKeyInput = document.getElementById("geminiApiKey");
   const geminiStatus = document.getElementById("geminiStatus");
+  const apiKeyBanner = document.querySelector(".api-key-banner");
 
+  // Function to hide the API banner
+  function hideApiBanner() {
+    if (apiKeyBanner) {
+      apiKeyBanner.style.transition = "opacity 0.3s ease";
+      apiKeyBanner.style.opacity = "0";
+      setTimeout(() => {
+        apiKeyBanner.style.display = "none";
+      }, 300);
+    }
+  }
+
+  // Function to show the API banner
+  window.showApiKeyBanner = function() {
+    if (apiKeyBanner) {
+      apiKeyBanner.style.display = "block";
+      apiKeyBanner.style.opacity = "1";
+    }
+  };
+
+  // Check if API key exists and hide banner on page load
   if (geminiApiKeyInput && geminiStatus) {
     const savedKey = localStorage.getItem("kadak-gemini-key");
     if (savedKey) {
       geminiApiKeyInput.value = savedKey;
       geminiStatus.textContent = "✅ API key loaded from local storage.";
+      // Hide the banner if key already exists
+      hideApiBanner();
     }
 
     function setGeminiStatus(msg, isError = false) {
@@ -230,6 +253,11 @@ document.addEventListener("DOMContentLoaded", function () {
       if (!key) return setGeminiStatus("Enter a key before saving.", true);
       localStorage.setItem("kadak-gemini-key", key);
       setGeminiStatus("✅ API key saved locally.");
+      
+      // Hide banner after successful save
+      setTimeout(() => {
+        hideApiBanner();
+      }, 800);
     });
 
     document
@@ -267,6 +295,14 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     }
   }
+
+  // Optional: Add a function to clear API key and show banner again
+  window.clearGeminiApiKey = function() {
+    localStorage.removeItem("kadak-gemini-key");
+    if (geminiApiKeyInput) geminiApiKeyInput.value = "";
+    if (geminiStatus) geminiStatus.textContent = "";
+    window.showApiKeyBanner();
+  };
 
   // ===== INVENTORY & SALES DASHBOARD LOGIC =====
   const inventoryTable = document.getElementById("inventoryTable");
